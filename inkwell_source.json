@@ -1,0 +1,43 @@
+[
+  {
+    "bookSourceName": "专属小说连载（云端追更）",
+    "bookSourceGroup": "专属定制",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://therinerelgf75-svg.github.io/my-novel",
+    "enabled": true,
+    "enabledExplore": true,
+    "searchUrl": "https://therinerelgf75-svg.github.io/my-novel/search.html?key={{key}}",
+    "exploreUrl": "全部连载::https://therinerelgf75-svg.github.io/my-novel/search.html",
+    "ruleSearch": {
+      "bookList": "class.book",
+      "name": "class.name@text",
+      "author": "class.author@text",
+      "lastChapter": "class.latest@text",
+      "intro": "class.intro@text",
+      "bookUrl": "class.name@href"
+    },
+    "ruleExplore": {
+      "bookList": "class.book",
+      "name": "class.name@text",
+      "author": "class.author@text",
+      "lastChapter": "class.latest@text",
+      "intro": "class.intro@text",
+      "bookUrl": "class.name@href"
+    },
+    "ruleBookInfo": {
+      "name": "class.book-name@text",
+      "author": "class.book-author@text",
+      "lastChapter": "class.book-latest@text",
+      "intro": "class.book-intro@text",
+      "tocUrl": "https://therinerelgf75-svg.github.io/my-novel/index.html"
+    },
+    "ruleToc": {
+      "chapterList": "class.toc@tag.li",
+      "chapterName": "tag.a@text",
+      "chapterUrl": "tag.a@href"
+    },
+    "ruleContent": {
+      "content": "class.content@html"
+    }
+  }
+]
