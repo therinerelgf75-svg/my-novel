@@ -29,7 +29,7 @@
       "author": "class.book-author@text",
       "lastChapter": "class.book-latest@text",
       "intro": "class.book-intro@text",
-      "tocUrl": "https://therinerelgf75-svg.github.io/my-novel/index.html"
+      "tocUrl": "class.book-toc@href"
     },
     "ruleToc": {
       "chapterList": "class.toc@tag.li",
